@@ -5,6 +5,6 @@
     "test:e2e": "lerna run --parallel test:e2e"
   },
   "devDependencies": {
-    "lerna": "^4.0.0"
+    "lerna": "^9.0.7"
   }
 }

@@ -10,7 +10,7 @@
   "dependencies": {
     "@toast-ui/editor": "^2.5.4",
     "@vue/composition-api": "^1.7.1",
-    "axios": "^1.2.2",
+    "axios": "^1.15.2",
     "axios-retry": "^3.3.1",
     "chart.js": "^2.9.3",
     "codejar": "^3.6.0",
